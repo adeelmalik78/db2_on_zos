@@ -1,0 +1,3 @@
+liquibase.connect
+*.html
+**/.DS_Store
